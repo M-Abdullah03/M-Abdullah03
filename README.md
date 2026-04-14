@@ -61,7 +61,7 @@ Currently Tech Lead at **Hexlertech**, where I architect event-driven AI systems
 
 ## Featured Projects
 
-### 🚀 [Draftly](https://draftly.so) — Agentic Script Generation SaaS
+### 🚀 [Draftly](https://draftly.to) — Agentic Script Generation SaaS
 > **PKR 1M+ Revenue**
 
 10-step agentic scriptwriting pipeline — topic input → Brave Search retrieval → multi-stage LLM orchestration (OpenAI) → polished script. Built the entire backend architecture.
